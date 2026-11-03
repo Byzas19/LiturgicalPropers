@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-30T12:38:56.266Z",
+  "lastUpdated": "2026-11-03T14:01:39.929Z",
   "sundays": [
     {
       "date": "2017-06-03",
@@ -1952,6 +1952,22 @@
     {
       "date": "2026-10-25",
       "title": "TWENTY-SECOND SUNDAY AFTER PENTECOST"
+    },
+    {
+      "date": "2026-11-01",
+      "title": "TWENTY-THIRD SUNDAY AFTER PENTECOST"
+    },
+    {
+      "date": "2026-11-08",
+      "title": "TWENTY-FOURTH SUNDAY AFTER PENTECOST\nST. MICHAEL THE ARCHANGEL AND ALL THE HEAVENLY ANGELS"
+    },
+    {
+      "date": "2026-11-15",
+      "title": "TWENTY-FIFTH SUNDAY AFTER PENTECOST"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "TWENTY-SIXTH SUNDAY AFTER PENTECOST\nPOSTFEAST OF THE ENTRANCE OF THE MOTHER OF GOD INTO THE TEMPLE"
     }
   ]
 }
