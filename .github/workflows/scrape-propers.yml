@@ -8,7 +8,7 @@ on:
   workflow_dispatch: # Allow manual trigger from GitHub UI
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   update-propers:
@@ -29,13 +29,20 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install chromium --with-deps
 
+      - name: Show runner and Playwright versions
+        run: |
+          grep PRETTY_NAME /etc/os-release
+          npx playwright --version
+
+      - name: Remove the four newest Sundays so the pipeline scrapes them again
+        run: rm data/propers/2026-11-29.json data/propers/2026-12-06.json data/propers/2026-12-13.json data/propers/2026-12-20.json
+
       - name: Run pipeline
         run: npx ts-node --project scripts/tsconfig.json scripts/pipeline.ts
 
-      - name: Commit and push new data
+      - name: Compare with the files made on Ubuntu 24.04 (no commit, no push)
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --staged --quiet || git commit -m "Update propers data [$(date -u +%Y-%m-%d)]"
-          git push
+          git status --short data/
+          git diff --stat -- data/propers
+          git diff --exit-code -- data/propers
+          echo "All four Sundays match the saved files exactly."
