@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "liturgicalTitle": "SUNDAY OF THE HOLY FOREFATHERS\n†The Holy Martyrs Eustratios, Auxentius, Eugenius, Mardarius and Orestes (284-305);\nand the Holy Martyr Lucia the Virgin",
+  "troparia": [
+    {
+      "label": "Troparion (4)",
+      "text": "When the disciples of the Lord learned from the angel the glorious news of the resurrection and cast off the ancestral\ncondemnation, they proudly told the apostles: Death has been plundered! Christ our God is risen, granting to the world great mercy.",
+      "tone": 4
+    },
+    {
+      "label": "Troparion (2)",
+      "text": "Through faith, O Christ, You justified the Patriarchs; for through them You made a commitment to a Church with\nGentiles. These Saints are glorified, because from them descends the Virgin who gave You birth. Through their prayers, O Christ our\nGod, have mercy on us.",
+      "tone": 2
+    },
+    {
+      "label": "Troparion (4)",
+      "text": "Your martyrs, O Lord, by their sufferings acquired the crowns of incorruptibility from You, our God. For possessing\nYour power, they overcame the torturers and shattered the feeble insolence of demons. By their supplications, save our souls.\nGlory be to the Father, and to the Son, and to the Holy Spirit.",
+      "tone": 4
+    }
+  ],
+  "kondakia": [
+    {
+      "label": "Kontakion (2)",
+      "text": "You shone, O victorious Martyr, as a brilliant light for those sitting in the darkness of ignorance. And armed with faith\nas with a lance, O Eustratios, most eloquent orator, you feared not your enemies' arrogance.\nNow and for ever and ever: Amen.",
+      "tone": 2
+    },
+    {
+      "label": "Kontakion (6)",
+      "text": "You did not worship a man-made image, O thrice-blessed Youths, but were glorified in the test of fire, protected by a\npower beyond description. From the searing flames you cried out to God, saying: Hasten to help us, O merciful Lord, for in Your\ngreatness You can do whatever You will.",
+      "tone": 6
+    }
+  ],
+  "pdfSourceUrl": "https://www.stamforddio.org/liturgical-propers",
+  "lastUpdated": "2026-12-19T15:31:18.230Z",
+  "prokeimenon": {
+    "text": "Prokimenon (4): Blessed are You, and praiseworthy, O Lord, the God of our fathers, and glorious forever is Your name.\nProkimenon (4): To the saints who are in His land, the Lord has made wonderful all His desires in them.",
+    "verse": "Verse: In all that You have done Your justice is apparent."
+  },
+  "epistle": {
+    "reference": "Col 3:4-11",
+    "text": "Reading of the Epistle of St. Paul to the Colossians.\n(Col 3:4-11)\nBrethren: When Christ your life appears, then you too will appear with him in glory. Put to death, then, the parts of you that are earthly:\nimmorality, impurity, passion, evil desire, and the greed that is idolatry. Because of these the wrath of God is coming upon the\ndisobedient. By these you too once conducted yourselves, when you lived in that way. But now you must put them all away: anger, fury,\nmalice, slander, and obscene language out of your mouths. Stop lying to one another, since you have taken off the old self with its\npractices and have put on the new self, which is being renewed, for knowledge, in the image of its creator. Here there is not Greek and\nJew, circumcision and uncircumcision, barbarian, Scythian, slave, free; but Christ is all and in all."
+  },
+  "alleluia": {
+    "verses": [
+      "Verse: Among his priests were Moses and Aaron; among those who invoked His name was Samuel.",
+      "Alleluia, Alleluia, Alleluia.",
+      "Verse: They invoked the Lord and He answered them.",
+      "Alleluia, Alleluia, Alleluia.",
+      "Verse: The just cried out and the Lord heard them, and delivered them out of all their afflictions.",
+      "Alleluia, Alleluia, Alleluia.",
+      "Verse: The afflictions of the just are many, and out of them all will the Lord deliver them.",
+      "Alleluia, Alleluia, Alleluia."
+    ]
+  },
+  "gospel": {
+    "reference": "Lk 14:16-24",
+    "text": "The Lord told this parable: “A man gave a great dinner to which he invited many. When the time for the dinner came, he dispatched his\nservant to say to those invited, ‘Come, everything is now ready’ But one by one, they all began to excuse themselves. The first said to\nhim, ‘I have purchased a field and must go to examine it; I ask you, consider me excused.’ And another said, ‘I have purchased five yoke\nof oxen and am on my way to evaluate them; I ask you, consider me excused.’ And another said, ‘I have just married a woman, and\ntherefore I cannot come.’ The servant went and reported this to his master. Then the master of the house in a rage commanded his\nservant, ‘Go quickly into the streets and alleys of the town and bring in here the poor and the crippled, the blind and the lame.’ The\nservant reported, ‘Sir, your orders have been carried out and still there is room.’ The master then ordered the servant, ‘Go out to the\nhighways and hedgerows and make people come in that my home may be filled. For, I tell you, none of those men who were invited will\ntaste my dinner.’”"
+  },
+  "communionHymn": "Praise the Lord from the heavens; praise Him in the highest.\nExult, you just, in the Lord: praise from the upright is fitting.\nAlleluia, Alleluia, Alleluia.",
+  "tone": 4
+}
