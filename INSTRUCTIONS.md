@@ -11,19 +11,18 @@ Source content lives at `https://www.stamforddio.org/liturgical-propers` as a li
 ## 1. Architecture & Tech Stack
 
 ### React Native App
-- **Expo SDK 54** (managed workflow) — pinned to SDK 54 for Expo Go compatibility
+- **Expo SDK 58** (managed workflow), React 19.3, React Native 0.88
 - **TypeScript** throughout
 - **React Navigation** — bottom tab navigator + native stack
-- **React Native Paper** — UI components
 - **Noto Serif / Noto Sans** — loaded via `expo-font` and `@expo-google-fonts`
 - **AsyncStorage** — local caching for offline use
-- **react-native-web** + **react-dom 18.3.1** — web browser support via `npm run web`
+- **react-native-web** + **react-dom 19.3.0** — web browser support via `npm run web`
 
 ### Data Layer — GitHub as the Backend
 There is no traditional backend. Instead:
 - A **GitHub Actions pipeline** scrapes the diocesan website, parses PDFs into structured JSON, and commits the results to `data/` in the repo
 - JSON files are served directly from **GitHub raw content URLs** (`raw.githubusercontent.com`)
-- The app fetches JSON from GitHub on launch and caches locally with **AsyncStorage**
+- The app fetches JSON from GitHub (network first) and keeps a copy in **AsyncStorage** for offline use
 - Zero hosting costs, no database, no server to maintain
 
 ### Data Pipeline (TypeScript/Node.js — runs in GitHub Actions)
@@ -285,7 +284,7 @@ npm run bootstrap  # First-time full import
 npm run pipeline   # Incremental update
 ```
 
-**Expo Go version required:** SDK 54. Use the latest version of Expo Go from the App Store / Play Store.
+**Expo Go version required:** SDK 58. Use the latest version of Expo Go from the App Store / Play Store.
 
 ---
 

@@ -1,6 +1,6 @@
 import { useState, useCallback, useEffect } from 'react';
 import { LiturgicalProper, PropersListItem } from '../data/types';
-import { fetchProperByDate, fetchPropersList } from '../data/api';
+import { fetchProperByDate, fetchPropersList, OfflineError } from '../data/api';
 
 interface UseProperResult {
   proper: LiturgicalProper | null;
@@ -16,25 +16,31 @@ export const useProper = (date: string): UseProperResult => {
   const [error, setError] = useState<string | null>(null);
   const [isCached, setIsCached] = useState(false);
 
-  const load = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async (showSpinner: boolean) => {
+    if (showSpinner) setIsLoading(true);
     setError(null);
     try {
       const result = await fetchProperByDate(date);
       setProper(result);
-      setIsCached(true);
+      setIsCached(result !== null);
     } catch (e) {
-      setError('Unable to load propers. Please check your connection.');
+      setError(
+        e instanceof OfflineError
+          ? 'Unable to load propers. Please check your connection.'
+          : 'Something went wrong loading the propers.'
+      );
     } finally {
       setIsLoading(false);
     }
   }, [date]);
 
   useEffect(() => {
-    load();
+    load(true);
   }, [load]);
 
-  return { proper, isLoading, error, isCached, refresh: load };
+  const refresh = useCallback(() => load(false), [load]);
+
+  return { proper, isLoading, error, isCached, refresh };
 };
 
 interface UsePopersListResult {
@@ -49,22 +55,24 @@ export const usePropersList = (): UsePopersListResult => {
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const load = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async (showSpinner: boolean) => {
+    if (showSpinner) setIsLoading(true);
     setError(null);
     try {
       const result = await fetchPropersList();
       setList(result);
     } catch (e) {
-      setError('Unable to load the calendar.');
+      setError('Unable to load the calendar. Please check your connection.');
     } finally {
       setIsLoading(false);
     }
   }, []);
 
   useEffect(() => {
-    load();
+    load(true);
   }, [load]);
 
-  return { list, isLoading, error, refresh: load };
+  const refresh = useCallback(() => load(false), [load]);
+
+  return { list, isLoading, error, refresh };
 };

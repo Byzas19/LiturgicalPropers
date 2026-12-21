@@ -24,6 +24,13 @@ export const CalendarScreen = () => {
   const navigation = useNavigation<CalendarNavProp>();
   const { list, isLoading, error, refresh } = usePropersList();
   const [searchQuery, setSearchQuery] = useState('');
+  const [isRefreshing, setIsRefreshing] = useState(false);
+
+  const handleRefresh = async () => {
+    setIsRefreshing(true);
+    await refresh();
+    setIsRefreshing(false);
+  };
 
   const filtered = useMemo(() => {
     const sorted = sortByDate(list);
@@ -65,7 +72,7 @@ export const CalendarScreen = () => {
       {error ? (
         <View style={styles.centered}>
           <Text style={[typography.body, { color: colors.textSecondary }]}>{error}</Text>
-          <TouchableOpacity onPress={refresh} style={[styles.retryButton, { borderColor: colors.primary }]}>
+          <TouchableOpacity onPress={handleRefresh} style={[styles.retryButton, { borderColor: colors.primary }]}>
             <Text style={[typography.subLabel, { color: colors.primary }]}>Retry</Text>
           </TouchableOpacity>
         </View>
@@ -73,6 +80,8 @@ export const CalendarScreen = () => {
         <FlatList
           data={filtered}
           keyExtractor={(item) => item.date}
+          refreshing={isRefreshing}
+          onRefresh={handleRefresh}
           renderItem={({ item }) => (
             <SundayListItem item={item} onPress={() => handleSelect(item.date)} />
           )}
